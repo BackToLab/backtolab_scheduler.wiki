@@ -1,7 +1,7 @@
 # Welcome to the backtolab_scheduler wiki!
 
 1. Review available prior work.
-    1. TODO: make a wiki page for that.
+    1. [Info and background](/BackToLab/backtolab_scheduler/wiki/Info-and-background.).
 2. Inputs
     1. Context - physical constraints
     2. People - temporal constraints
